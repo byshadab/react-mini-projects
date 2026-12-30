@@ -1,16 +1,49 @@
-# React + Vite
+# React Props – Job Cards
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A simple job listings UI built with React to practice **Props**, reusable components, and rendering dynamic data.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- Reusable job card component
+- Passing data through props
+- Rendering multiple cards using JavaScript `map()`
+- Dynamic company details, job titles, tags, salary, and location
+- Responsive layout
 
-## React Compiler
+## Tech Stack
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- React
+- JavaScript
+- CSS
+- Vite
+- Lucide React
 
-## Expanding the ESLint configuration
+## Getting Started
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Clone the repository:
+
+```bash
+git clone [repository-url]
+```
+
+Navigate to the project folder:
+
+```bash
+cd react-mini-projects/props-job-cards
+```
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Start the development server:
+
+```bash
+npm run dev
+```
+
+## Learning Objective
+
+This project was created to understand how React Props work and how to build reusable components by passing dynamic data from a parent component to child components.
